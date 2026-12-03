@@ -1,3 +1,4 @@
+
 # Israel Road Safety EDA 2024
 
 ![Python](https://img.shields.io/badge/Python-Data%20Science-blue)
@@ -351,7 +352,7 @@ six examined variables.
 Statistical significance does not necessarily imply
 a large practical effect or a causal relationship.
 
-![Statistical Association](images/statistical_association.png)
+![Statistical Association](images/statistical_associations.png)
 
 ---
 
@@ -529,12 +530,11 @@ Israel_Road_Safety_EDA_2024/
     |-- day_night_severity.png
     |-- speed_limit_severity.png
     |-- weather_severity.png
-    |-- statistical_association.png
+    |-- statistical_associations.png
 ```
 
 ---
 
-The final notebook exports the statistical association figure as `images/statistical_associations.png`. The repository image link above retains the existing documented filename until the exported files are synchronized.
 
 ## Installation and Execution
 

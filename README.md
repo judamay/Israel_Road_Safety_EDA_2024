@@ -1,4 +1,3 @@
-
 # Israel Road Safety EDA 2024
 
 ![Python](https://img.shields.io/badge/Python-Data%20Science-blue)
@@ -6,6 +5,8 @@
 ![Analysis](https://img.shields.io/badge/Analysis-EDA-orange)
 ![Records](https://img.shields.io/badge/Accidents-8315-red)
 ![Platform](https://img.shields.io/badge/Platform-Google%20Colab-yellow)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/judamay/Israel_Road_Safety_EDA_2024/blob/main/Israel_Road_Safety_EDA_2024.ipynb)
 
 ## Project Overview
 
@@ -55,6 +56,8 @@ accident prevention, and evidence-based safety management.
 | Serious or fatal accidents | 2,857 |
 | Serious or fatal accident percentage | 34.36% |
 | Original dataset variables | 45 |
+| Derived analytical variables | 15 |
+| Final dataset variables | 60 |
 | Duplicate accident IDs | 0 |
 
 > The unit of analysis is an accident, not an individual
@@ -498,7 +501,6 @@ accident risk.
 | Seaborn | Statistical visualization |
 | SciPy | Statistical analysis |
 | OpenPyXL | Excel file processing |
-| Requests | GitHub data retrieval |
 | IPython | Interactive output and HTML display |
 | HTML and CSS | Standalone research dashboards |
 | GitHub | Version control and project documentation |
@@ -532,18 +534,27 @@ Israel_Road_Safety_EDA_2024/
 
 ---
 
+The final notebook exports the statistical association figure as `images/statistical_associations.png`. The repository image link above retains the existing documented filename until the exported files are synchronized.
+
 ## Installation and Execution
 
-### Step 1: Clone the Repository
+### Option A: Run in Google Colab (Recommended)
+
+1. [Open the notebook in Google Colab](https://colab.research.google.com/github/judamay/Israel_Road_Safety_EDA_2024/blob/main/Israel_Road_Safety_EDA_2024.ipynb).
+2. Connect to a Python runtime.
+3. Select **Runtime > Run all**.
+
+All three source files are loaded directly from the public GitHub repository. An internet connection is required for data loading. No authentication tokens, private credentials, or manual file uploads are required.
+
+### Option B: Local Execution
+
+#### Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/judamay/Israel_Road_Safety_EDA_2024.git
 ```
 
-Repository access permissions are required if the
-repository is private.
-
-### Step 2: Install Dependencies
+#### Step 2: Install Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -552,26 +563,38 @@ pip install -r requirements.txt
 The requirements file documents the package versions
 used during development.
 
-### Step 3: Open the Notebook
+#### Step 3: Open the Notebook
 
 [Israel Road Safety EDA 2024 Notebook](Israel_Road_Safety_EDA_2024.ipynb)
 
 The notebook was developed using Google Colab.
 
-### Step 4: Execute the Analysis
+#### Step 4: Execute the Analysis
 
-Open the notebook in Google Colab and select:
+Open the notebook in a compatible Jupyter environment and run all cells sequentially. The notebook was developed and validated in Google Colab; local execution has not been independently verified.
 
-Runtime > Run all
+---
 
-The current development version retrieves the
-dataset from GitHub using authenticated access.
+## Final Validation and Reproducibility
 
-Independent execution requires appropriate repository
-access and data-loading configuration.
+The final notebook was successfully executed in a clean Google Colab runtime. All 18 final validation checks passed.
 
-The data-loading workflow is subject to final
-reproducibility validation before submission.
+| Validation Indicator | Result |
+|---|---:|
+| Original and final accident records | 8,315 |
+| Original variables preserved | 45 |
+| Derived analytical variables | 15 |
+| Final dataset variables | 60 |
+| Duplicate accident identifiers | 0 |
+| Generated PNG visualizations | 4 |
+| Generated HTML dashboards | 5 |
+| Passed validation checks | 18 / 18 |
+| Failed validation checks | 0 |
+| Validation success rate | 100% |
+
+The original data values were preserved without modification. The notebook generates four individual dashboard sections and one combined HTML dashboard, as well as four PNG visualizations. Generated files are saved in the execution environment; this does not automatically upload them to GitHub.
+
+These checks establish computational consistency and successful execution in the tested environment, not causal validity or independent verification of every research conclusion.
 
 ---
 
@@ -580,6 +603,8 @@ reproducibility validation before submission.
 Israel Central Bureau of Statistics (CBS)
 
 - [Official CBS Website](https://www.cbs.gov.il/)
+- [Government Open Data Portal](https://data.gov.il/)
+- [Road accident dataset listing](https://data.gov.il/dataset/2023-puf)
 - Road accident dataset, reference year 2024
 - Official dataset dictionary
 - Official dataset codebook
